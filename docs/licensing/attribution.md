@@ -1,6 +1,6 @@
 # Attribution and licensing index
 
-Myna3D is a clone of Blender. This page **indexes** where legal texts live. It does **not** replace them.
+AORMS-Form is a clone of Blender. This page **indexes** where legal texts live. It does **not** replace them.
 
 Policy overview: [`policy.md`](policy.md).
 
@@ -8,11 +8,11 @@ Policy overview: [`policy.md`](policy.md).
 
 | Item | Location |
 | --- | --- |
-| Product name | Myna3D |
+| Product name | AORMS-Form |
 | Developer | Human Centric Works · Hospet |
-| Suite | the MynaHub suite |
+| Suite | AORMS Suite |
 | Principle | Open Source. Built for Architects. Driven by Community. |
-| Source repository | https://github.com/HolagundiWorks/o-form |
+| Source repository | https://github.com/HolagundiWorks/AORMS-Form |
 | Verified application license | GNU GPL v2 or later (`GPL-2.0-or-later`) |
 
 ## Canonical license and notice files
@@ -32,10 +32,10 @@ Policy overview: [`policy.md`](policy.md).
 
 ## Provenance statement (for redistributors)
 
-Myna3D redistributes and modifies Blender 5.2.3 LTS source under the GNU General Public License, version 2 or later. Copyright in inherited code remains with the Blender Authors / Blender Foundation and other listed copyright holders. Myna3D product modifications (application template, lite CMake config, window title hooks, documentation, independence tooling) are Copyright 2026 Human Centric Works / Myna3D Authors under the same GPL terms unless a file header says otherwise.
+AORMS-Form redistributes and modifies Blender 5.2.3 LTS source under the GNU General Public License, version 2 or later. Copyright in inherited code remains with the Blender Authors / Blender Foundation and other listed copyright holders. AORMS-Form product modifications (application template, lite CMake config, window title hooks, documentation, independence tooling) are Copyright 2026 Human Centric Works / Myna3D Authors (historical attribution) under the same GPL terms unless a file header says otherwise.
 
-Myna3D is **not** an official Blender Foundation product. Independent development (no Blender upstream remote) does **not** cancel GPL or third-party notice obligations.
+AORMS-Form is **not** an official Blender Foundation product. Independent development (no Blender upstream remote) does **not** cancel GPL or third-party notice obligations.
 
 ## Related applications
 
-Sibling products (separate repositories) include MynaHub, MynaOps, and MynaCAD. Their licenses may differ; do not assume GPL for those trees from this document.
+Sibling products (separate repositories) include AORMS-Hub, AORMS-Works, and AORMS-Mobile. Their licenses may differ; do not assume GPL for those trees from this document.
