@@ -1,13 +1,13 @@
-# Myna3D releases
+# AORMS-Form releases
 
-Myna3D owns its release process. Releases are **not** synchronized to Blender upstream tags or schedules.
+AORMS-Form owns its release process. Releases are **not** synchronized to Blender upstream tags or schedules.
 
 ## Versioning
 
 | Kind | Where | Notes |
 | --- | --- | --- |
 | Internal Blender compatibility version | `source/blender/blenkernel/BKE_blender_version.h` (`BLENDER_VERSION` 502 / patch 3 / LTS) | Keeps `.blend` and prebuilt libs aligned. **Do not bump casually.** |
-| Myna3D product release | Git tags / GitHub Releases on this repository | Chosen by Myna3D maintainers; need not match Blender’s marketing version |
+| AORMS-Form product release | Git tags / GitHub Releases on this repository | Chosen by AORMS-Form maintainers; need not match Blender’s marketing version |
 
 Do **not** automate “follow latest Blender tag” version sync. Changing `BLENDER_VERSION` can break libraries and file IO; treat it as a compatibility project, not a branding knob.
 
@@ -22,15 +22,15 @@ Do **not** automate “follow latest Blender tag” version sync. Changing `BLEN
    - `NOTICE` and `release/text/copyright.txt`  
    - `release/license/` (third-party notices)  
    - `release/text/readme.html`  
-   - Corresponding **source** for the tagged release (public tag/archive on https://github.com/HolagundiWorks/o-form, or another GPL-compliant offer)  
+   - Corresponding **source** for the tagged release (public tag/archive on https://github.com/HolagundiWorks/AORMS-Form, or another GPL-compliant offer)  
    Do not strip notices. A public repo alone does not prove a given binary build was compliant — attach or link the matching source tag.  
 6. **Independence check** — run `tools/oform_check_independence.py`.  
-7. **Publish** — tag on `main`, attach artifacts on GitHub Releases for https://github.com/HolagundiWorks/o-form, write release notes and known issues.  
+7. **Publish** — tag on `main`, attach artifacts on GitHub Releases for https://github.com/HolagundiWorks/AORMS-Form, write release notes and known issues.  
 8. **Install / upgrade notes** — document unpack path (no spaces), launch `oform.exe`, and that files remain `.blend`.
 
 ## What not to do
 
-- Do not merge Blender release branches into Myna3D to “catch up.”  
+- Do not merge Blender release branches into AORMS-Form to “catch up.”  
 - Do not require projects.blender.org for release coordination.  
 - Do not rewrite history when tagging.  
 - Do not ship builds without license/notice files to “simplify” branding.  
