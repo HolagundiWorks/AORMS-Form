@@ -1,8 +1,8 @@
-# Build Myna3D on Windows
+# Build AORMS-Form on Windows
 
 Verified product path: **Windows**, Visual Studio **2022** Build Tools (`2022b`), lite **Release** configuration.
 
-The source path must **not** contain spaces. Recommended location: `D:\o-form`.
+The source path must **not** contain spaces. Recommended location: `D:\AORMS-Form`.
 
 ## Prerequisites
 
@@ -16,15 +16,15 @@ Use `cmd.exe` for `make` (not PowerShell), matching Blender’s Windows scripts.
 ## Get the source
 
 ```
-git clone https://github.com/HolagundiWorks/o-form.git D:\o-form
-cd /d D:\o-form
+git clone https://github.com/HolagundiWorks/AORMS-Form.git D:\AORMS-Form
+cd /d D:\AORMS-Form
 ```
 
 Default branch is `main`.
 
 ## Libraries and compile
 
-Confirm remotes first (`git remote -v`). Routine development uses only the Myna3D `origin` (https://github.com/HolagundiWorks/o-form.git). Do not add a Blender source upstream.
+Confirm remotes first (`git remote -v`). Routine development uses only the AORMS-Form `origin` (https://github.com/HolagundiWorks/AORMS-Form.git). Do not add a Blender source upstream.
 
 ```
 make update
@@ -40,7 +40,7 @@ Typical output:
 D:\build_windows_OForm_x64_vc17_Release\bin\Release\oform.exe
 ```
 
-`oform.exe` is a POST_BUILD copy of `blender.exe`. Launching it loads the Myna3D app template.
+`oform.exe` is a POST_BUILD copy of `blender.exe`. Launching it loads the AORMS-Form app template.
 
 ## Python-only iteration
 
@@ -56,7 +56,7 @@ Delete `__pycache__` in that folder after copying.
 
 ```
 cd /d D:\build_windows_OForm_x64_vc17_Release\bin\Release
-oform.exe --background --factory-startup --python D:\o-form\scripts\startup\bl_app_templates_system\oform\selftest.py
+oform.exe --background --factory-startup --python D:\AORMS-Form\scripts\startup\bl_app_templates_system\oform\selftest.py
 ```
 
 Success prints `OFORM_SELFTEST_OK`.
@@ -80,4 +80,4 @@ Expect `oform_check_independence: OK`. See the [developer guide](../developer/ar
 
 ## Other platforms
 
-macOS and Linux Blender build scripts remain in-tree. They are **not** verified Myna3D product deliverables in this documentation pass.
+macOS and Linux Blender build scripts remain in-tree. They are **not** verified AORMS-Form product deliverables in this documentation pass.
