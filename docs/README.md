@@ -1,10 +1,10 @@
-# Myna3D documentation
+# AORMS-Form documentation
 
-Product documentation for **Myna3D**, the 3D modelling application in **the MynaHub suite**.
+Product documentation for **AORMS-Form**, the 3D modelling application in **AORMS Suite**.
 
 **Open Source. Built for Architects. Driven by Community.**
 
-Myna3D is a clone of Blender 5.2.3 LTS. This `docs/` tree describes the product. Inherited Blender developer manuals and generators remain under [`doc/`](../doc/).
+AORMS-Form is a clone of Blender 5.2.3 LTS. This `docs/` tree describes the product. Inherited Blender developer manuals and generators remain under [`doc/`](../doc/).
 
 ## Guides
 
@@ -14,18 +14,21 @@ Myna3D is a clone of Blender 5.2.3 LTS. This `docs/` tree describes the product.
 | [UI redesign audit](developer/ui-redesign-audit.md) | Phase 1 inventory — conflicts, classify, sequence |
 | [UI design system](developer/ui-design-system.md) | Tokens, workspace layout, command taxonomy |
 | [Developer guide](developer/architecture.md) | Independence policy, remotes, architecture, checks |
-| [BIM ↔ ShilpiDB](developer/bim-shilpidb.md) | IFC sidecar on shared suite store |
-| [Suite take-off](developer/suite-takeoff.md) | Coherent take-off across Myna3D · MynaCAD · MynaOps |
-| [OSAS project folder](developer/osas-project-folder.md) | MynaHub create → draft + form + shilpi + live sync |
-| [OSAS project folder](developer/osas-project-folder.md) | MynaHub create → draft + form + shilpi, live sync |
-| [OSAS project folder](developer/osas-project-folder.md) | MynaHub create → draft + form + shilpi, live sync |
-| [Releases](developer/releases.md) | Myna3D-owned versioning and release checklist |
+| [Releases](developer/releases.md) | AORMS-Form-owned versioning and release checklist |
 | [Windows build](build/windows.md) | Prerequisites, `make oform`, selftest |
 | [Licensing policy](licensing/policy.md) | Open-source / GPL policy and unresolved questions |
 | [Licensing / attribution](licensing/attribution.md) | Map of LICENSE, COPYING, NOTICE, third-party files |
 | [Contributing](../CONTRIBUTING.md) | Issues, PRs, required tests |
 
 **Policy:** No Blender upstream. No upstream merges. No upstream synchronization.
+
+## Previous integration designs
+
+These describe an earlier implementation, not a verified AORMS Server integration:
+
+- [Earlier BIM integration](developer/bim-shilpidb.md)
+- [Earlier take-off integration](developer/suite-takeoff.md)
+- [Earlier project-folder format](developer/osas-project-folder.md)
 
 ## Maintenance
 
@@ -44,4 +47,4 @@ Myna3D is a clone of Blender 5.2.3 LTS. This `docs/` tree describes the product.
 - Product README: [`../README.md`](../README.md)  
 - Contributing: [`../CONTRIBUTING.md`](../CONTRIBUTING.md)  
 - Shipped end-user readme: [`../release/text/readme.html`](../release/text/readme.html)  
-- Source: https://github.com/HolagundiWorks/o-form  
+- Source: https://github.com/HolagundiWorks/AORMS-Form  
