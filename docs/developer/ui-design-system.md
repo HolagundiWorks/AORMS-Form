@@ -1,12 +1,12 @@
-# Myna3D design system & workspace specification
+# AORMS-Form design system & workspace specification
 
-**Status:** Product UI matches **MynaCAD WinUI** Density + ColorTokens.  
+**Status:** Product UI matches **the earlier drafting shell** Density + ColorTokens.  
 **Flag:** `design.UI_SHELL_V2` off.  
-**Sources:** `O-DRAFT/apps/aad-winui/Density.cs`, `Themes/ColorTokens.xaml`, `ToolCatalog`.
+**References:** [AORMS-UI](https://github.com/HolagundiWorks/AORMS-UI) and the local workspace design.
 
 ---
 
-## 1. Design tokens (the suite palette: MynaUI `Themes/SuiteColors*.xaml`, brand guide in [BRANDING.md](../BRANDING.md))
+## 1. Design tokens (the suite palette: AORMS-UI `Themes/SuiteColors*.xaml`, brand guide in [BRANDING.md](../BRANDING.md))
 
 | Token | Light | Dark | Use |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Density: **32 DIP** tool buttons, **280 DIP** side panel, Ask bar max **600**, s
 
 ---
 
-## 2. Workspace layout (MynaCAD WinUI)
+## 2. Workspace layout (the earlier drafting shell)
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
@@ -42,7 +42,7 @@ Density: **32 DIP** tool buttons, **280 DIP** side panel, Ask bar max **600**, s
 └──────────────────────────────────────────────────────────────┘
 ```
 
-Tool strip catalog mirrors MynaCAD `ToolCatalog` (Select, Line, Circle, Arc, Rect, Move, Rotate, Offset, Push/Pull, Trim, Eraser, Measure, Paint).
+Tool strip catalog mirrors AORMS-Works `ToolCatalog` (Select, Line, Circle, Arc, Rect, Move, Rotate, Offset, Push/Pull, Trim, Eraser, Measure, Paint).
 
 ---
 
