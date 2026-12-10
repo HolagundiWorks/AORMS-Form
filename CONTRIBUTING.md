@@ -1,6 +1,6 @@
-# Contributing to Myna3D
+# Contributing to AORMS-Form
 
-Myna3D is developed by Human Centric Works for **the MynaHub suite**. It is an independently maintained product whose source tree originated as a Blender 5.2.3 LTS clone.
+AORMS-Form is developed by Human Centric Works for **AORMS Suite**. It is an independently maintained product whose source tree originated as a Blender 5.2.3 LTS clone.
 
 **Open Source. Built for Architects. Driven by Community.**
 
@@ -14,13 +14,13 @@ Full developer guide: [docs/developer/architecture.md](docs/developer/architectu
 2. Prefer product changes under `scripts/startup/bl_app_templates_system/oform/`.  
 3. Do not remove or rewrite license texts, `AUTHORS`, or third-party notices.  
 4. Do **not** add a Blender upstream remote, restore upstream sync scripts, or rewrite Git history.  
-5. Confirm remotes with `git remote -v` — `origin` should be https://github.com/HolagundiWorks/o-form.git.
+5. Confirm remotes with `git remote -v` — `origin` should be https://github.com/HolagundiWorks/AORMS-Form.git.
 
 ## Issues and features
 
-- File issues and feature requests on **this** repository: https://github.com/HolagundiWorks/o-form/issues  
-- Describe the Myna3D workflow impact, steps to reproduce, and platform (Windows build is the verified product path).  
-- Do not open Blender Foundation tracker tickets expecting them to be handled here, and do not expect projects.blender.org review of Myna3D patches.
+- File issues and feature requests on **this** repository: https://github.com/HolagundiWorks/AORMS-Form/issues  
+- Describe the AORMS-Form workflow impact, steps to reproduce, and platform (Windows build is the verified product path).  
+- Do not open Blender Foundation tracker tickets expecting them to be handled here, and do not expect projects.blender.org review of AORMS-Form patches.
 
 ## Branches and commits
 
@@ -31,7 +31,7 @@ Full developer guide: [docs/developer/architecture.md](docs/developer/architectu
 
 ## Pull requests
 
-Open PRs against `main` on https://github.com/HolagundiWorks/o-form. Use the repository PR template.
+Open PRs against `main` on https://github.com/HolagundiWorks/AORMS-Form. Use the repository PR template.
 
 Include:
 
@@ -62,7 +62,7 @@ Releases: [docs/developer/releases.md](docs/developer/releases.md).
 
 - Project policy: [docs/licensing/policy.md](docs/licensing/policy.md).  
 - New third-party code must keep compatible licenses and attribution (`release/license/`, `NOTICE`, file SPDX headers).  
-- Do not rebrand third-party projects as Myna3D.  
+- Do not rebrand third-party projects as AORMS-Form.  
 - Do not add a conflicting license to inherited Blender code.  
 - Do not delete `LICENSE`, `COPYING`, `NOTICE`, or third-party notice files.  
 - Map: [docs/licensing/attribution.md](docs/licensing/attribution.md).
@@ -73,4 +73,4 @@ No `SECURITY.md` is published yet. Report security issues privately via the Hola
 
 ## License
 
-Myna3D is **GPL-2.0-or-later**. Contributions are expected under the same terms as the files you modify, typically **GPL-2.0-or-later**, unless a file header states a compatible existing license that must be preserved.
+AORMS-Form is **GPL-2.0-or-later**. Contributions are expected under the same terms as the files you modify, typically **GPL-2.0-or-later**, unless a file header states a compatible existing license that must be preserved.
