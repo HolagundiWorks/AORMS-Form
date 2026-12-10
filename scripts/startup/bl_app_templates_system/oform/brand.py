@@ -16,6 +16,8 @@ import os
 import struct
 import zlib
 
+import form_accent_tokens as shared_accents
+
 _HERE = os.path.dirname(os.path.abspath(__file__))
 
 # The suite palette (o-ui Themes/SuiteColors.xaml): neutral surfaces, Midnight ink, Grove accent.
@@ -29,10 +31,10 @@ MUTED = (62, 86, 160)          # #3E56A0 Midnight soft: secondary text (5.7 : 1 
 MUTED_FAINT = (84, 107, 136)   # #546B88 muted text (4.5 : 1 on #E4EAF2)
 EDGE = (216, 222, 232)         # #D8DEE8 BorderDefault
 # O-Form's colour in the suite: Grove. White on it is 7.6 : 1.
-GROVE = (22, 96, 64)           # #166040
-GROVE_HOVER = (18, 82, 54)     # #125236
-GROVE_PRESSED = (14, 66, 44)   # #0E422C
-GROVE_WASH = (228, 240, 234)   # #E4F0EA selection wash on light surfaces
+GROVE = shared_accents.GROVE
+GROVE_HOVER = shared_accents.GROVE_HOVER
+GROVE_PRESSED = shared_accents.GROVE_PRESSED
+GROVE_WASH = shared_accents.GROVE_WASH
 MARK_PLATE = GROVE             # the mark's tile
 MARK_GLYPH = WHITE             # the mark's strokes
 MARK_PLATE_ON = GROVE_HOVER
@@ -53,11 +55,11 @@ INK_DARK = (243, 243, 243)     # #F3F3F3
 MUTED_DARK = (200, 200, 200)   # #C8C8C8
 MUTED_FAINT_DARK = (154, 154, 154)  # #9A9A9A
 EDGE_DARK = (61, 61, 61)       # #3D3D3D
-AI_ACCENT_DARK = (63, 191, 138)  # #3FBF8A Grove, dark tint
+AI_ACCENT_DARK = shared_accents.AI_ACCENT_DARK
 CAD_ACCENT_DARK = (108, 203, 138)  # #6CCB8A
 CANVAS_DARK = (0, 0, 0)
 SELECT_DARK = AI_ACCENT_DARK
-SELECTED_CTRL_DARK = (20, 48, 42)  # #14302A Grove wash, dark
+SELECTED_CTRL_DARK = shared_accents.SELECTED_CTRL_DARK
 # Back-compat aliases used by icon / mark generators
 ACCENT_MARK = MARK_PLATE
 
