@@ -57,6 +57,8 @@ AORMS-Form is **not** affiliated with the Blender Foundation or with Trimble. It
 
 ## Branding
 
+Follow the [AORMS Suite naming standards](https://github.com/HolagundiWorks/AORMS-Hub/blob/main/docs/ecosystem/BRANDING-STANDARDS.md) for product names and release copy.
+
 Identity module: `scripts/startup/bl_app_templates_system/oform/brand.py`.
 
 | Token | Value |
